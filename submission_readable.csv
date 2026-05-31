@@ -1,0 +1,481 @@
+Row_ID,Date,Year,Month,Quarter,Region,Model,Source_Type,Predicted_Deliveries,Actual_Deliveries,Difference
+0,2024-01-01,2024,1,1,Asia,Cybertruck,Interpolated (Month),8226.52,8253.0,-26.48
+1,2024-01-01,2024,1,1,Asia,Model 3,Interpolated (Month),13861.43,13920.0,-58.57
+2,2024-01-01,2024,1,1,Asia,Model S,Estimated (Region),9181.05,9189.0,-7.95
+3,2024-01-01,2024,1,1,Asia,Model X,Interpolated (Month),3296.79,3197.0,99.79
+4,2024-01-01,2024,1,1,Asia,Model Y,Estimated (Region),7029.21,7061.0,-31.79
+5,2024-01-01,2024,1,1,Europe,Cybertruck,Interpolated (Month),16414.21,16353.0,61.21
+6,2024-01-01,2024,1,1,Europe,Model 3,Official (Quarter),16397.94,16404.0,-6.06
+7,2024-01-01,2024,1,1,Europe,Model S,Interpolated (Month),15470.37,15476.0,-5.63
+8,2024-01-01,2024,1,1,Europe,Model X,Interpolated (Month),13543.67,13567.0,-23.33
+9,2024-01-01,2024,1,1,Europe,Model Y,Official (Quarter),14674.74,14668.0,6.74
+10,2024-01-01,2024,1,1,Middle East,Cybertruck,Interpolated (Month),9763.42,9756.0,7.42
+11,2024-01-01,2024,1,1,Middle East,Model 3,Interpolated (Month),10136.04,10132.0,4.04
+12,2024-01-01,2024,1,1,Middle East,Model S,Estimated (Region),14266.77,14286.0,-19.23
+13,2024-01-01,2024,1,1,Middle East,Model X,Official (Quarter),15350.16,15387.0,-36.84
+14,2024-01-01,2024,1,1,Middle East,Model Y,Official (Quarter),15069.06,15113.0,-43.94
+15,2024-01-01,2024,1,1,North America,Cybertruck,Official (Quarter),8771.85,8771.0,0.85
+16,2024-01-01,2024,1,1,North America,Model 3,Official (Quarter),3803.85,3819.0,-15.15
+17,2024-01-01,2024,1,1,North America,Model S,Estimated (Region),12637.8,12668.0,-30.2
+18,2024-01-01,2024,1,1,North America,Model X,Official (Quarter),7356.51,7363.0,-6.49
+19,2024-01-01,2024,1,1,North America,Model Y,Official (Quarter),15355.23,15314.0,41.23
+20,2024-02-01,2024,2,1,Asia,Cybertruck,Interpolated (Month),17456.99,17392.0,64.99
+21,2024-02-01,2024,2,1,Asia,Model 3,Official (Quarter),5091.03,5081.0,10.03
+22,2024-02-01,2024,2,1,Asia,Model S,Estimated (Region),4919.65,4948.0,-28.35
+23,2024-02-01,2024,2,1,Asia,Model X,Interpolated (Month),13012.0,13035.0,-23.0
+24,2024-02-01,2024,2,1,Asia,Model Y,Official (Quarter),11768.7,11792.0,-23.3
+25,2024-02-01,2024,2,1,Europe,Cybertruck,Estimated (Region),7650.4,7689.0,-38.59
+26,2024-02-01,2024,2,1,Europe,Model 3,Estimated (Region),5710.94,5737.0,-26.06
+27,2024-02-01,2024,2,1,Europe,Model S,Official (Quarter),12888.42,12899.0,-10.58
+28,2024-02-01,2024,2,1,Europe,Model X,Interpolated (Month),3215.58,3265.0,-49.42
+29,2024-02-01,2024,2,1,Europe,Model Y,Official (Quarter),9481.27,9475.0,6.27
+30,2024-02-01,2024,2,1,Middle East,Cybertruck,Estimated (Region),10266.81,10257.0,9.81
+31,2024-02-01,2024,2,1,Middle East,Model 3,Interpolated (Month),16406.91,16451.0,-44.09
+32,2024-02-01,2024,2,1,Middle East,Model S,Official (Quarter),12154.28,12160.0,-5.72
+33,2024-02-01,2024,2,1,Middle East,Model X,Interpolated (Month),12925.59,12916.0,9.59
+34,2024-02-01,2024,2,1,Middle East,Model Y,Estimated (Region),12443.16,12422.0,21.16
+35,2024-02-01,2024,2,1,North America,Cybertruck,Estimated (Region),15965.74,15966.0,-0.26
+36,2024-02-01,2024,2,1,North America,Model 3,Interpolated (Month),7270.68,7238.0,32.67
+37,2024-02-01,2024,2,1,North America,Model S,Interpolated (Month),2926.57,3021.0,-94.43
+38,2024-02-01,2024,2,1,North America,Model X,Official (Quarter),11570.53,11602.0,-31.47
+39,2024-02-01,2024,2,1,North America,Model Y,Interpolated (Month),6842.19,6847.0,-4.81
+40,2024-03-01,2024,3,1,Asia,Cybertruck,Interpolated (Month),12463.29,12472.0,-8.71
+41,2024-03-01,2024,3,1,Asia,Model 3,Official (Quarter),11340.24,11335.0,5.25
+42,2024-03-01,2024,3,1,Asia,Model S,Estimated (Region),9138.36,9135.0,3.36
+43,2024-03-01,2024,3,1,Asia,Model X,Interpolated (Month),3096.48,3163.0,-66.52
+44,2024-03-01,2024,3,1,Asia,Model Y,Official (Quarter),11561.38,11566.0,-4.62
+45,2024-03-01,2024,3,1,Europe,Cybertruck,Official (Quarter),8483.14,8489.0,-5.86
+46,2024-03-01,2024,3,1,Europe,Model 3,Official (Quarter),13806.07,13755.0,51.07
+47,2024-03-01,2024,3,1,Europe,Model S,Official (Quarter),8141.63,8148.0,-6.37
+48,2024-03-01,2024,3,1,Europe,Model X,Interpolated (Month),9718.75,9744.0,-25.25
+49,2024-03-01,2024,3,1,Europe,Model Y,Official (Quarter),14455.7,14419.0,36.7
+50,2024-03-01,2024,3,1,Middle East,Cybertruck,Estimated (Region),13572.12,13546.0,26.12
+51,2024-03-01,2024,3,1,Middle East,Model 3,Interpolated (Month),16559.73,16656.0,-96.27
+52,2024-03-01,2024,3,1,Middle East,Model S,Official (Quarter),11371.05,11386.0,-14.95
+53,2024-03-01,2024,3,1,Middle East,Model X,Interpolated (Month),8112.51,8095.0,17.51
+54,2024-03-01,2024,3,1,Middle East,Model Y,Interpolated (Month),10986.39,10989.0,-2.61
+55,2024-03-01,2024,3,1,North America,Cybertruck,Official (Quarter),8843.01,8819.0,24.01
+56,2024-03-01,2024,3,1,North America,Model 3,Estimated (Region),7863.81,7874.0,-10.19
+57,2024-03-01,2024,3,1,North America,Model S,Estimated (Region),3937.64,3907.0,30.65
+58,2024-03-01,2024,3,1,North America,Model X,Interpolated (Month),8275.57,8283.0,-7.43
+59,2024-03-01,2024,3,1,North America,Model Y,Official (Quarter),3281.48,3180.0,101.48
+60,2024-04-01,2024,4,2,Asia,Cybertruck,Interpolated (Month),7413.49,7394.0,19.49
+61,2024-04-01,2024,4,2,Asia,Model 3,Official (Quarter),5563.62,5616.0,-52.38
+62,2024-04-01,2024,4,2,Asia,Model S,Estimated (Region),6648.52,6656.0,-7.48
+63,2024-04-01,2024,4,2,Asia,Model X,Interpolated (Month),6254.6,6267.0,-12.4
+64,2024-04-01,2024,4,2,Asia,Model Y,Interpolated (Month),12663.78,12693.0,-29.21
+65,2024-04-01,2024,4,2,Europe,Cybertruck,Estimated (Region),3210.02,3297.0,-86.98
+66,2024-04-01,2024,4,2,Europe,Model 3,Official (Quarter),13116.78,13127.0,-10.22
+67,2024-04-01,2024,4,2,Europe,Model S,Official (Quarter),9478.75,9469.0,9.75
+68,2024-04-01,2024,4,2,Europe,Model X,Estimated (Region),9742.92,9738.0,4.92
+69,2024-04-01,2024,4,2,Europe,Model Y,Official (Quarter),15324.55,15319.0,5.55
+70,2024-04-01,2024,4,2,Middle East,Cybertruck,Interpolated (Month),11334.69,11345.0,-10.31
+71,2024-04-01,2024,4,2,Middle East,Model 3,Official (Quarter),14569.59,14574.0,-4.41
+72,2024-04-01,2024,4,2,Middle East,Model S,Interpolated (Month),2484.27,2533.0,-48.73
+73,2024-04-01,2024,4,2,Middle East,Model X,Interpolated (Month),10434.58,10425.0,9.58
+74,2024-04-01,2024,4,2,Middle East,Model Y,Official (Quarter),7355.92,7310.0,45.92
+75,2024-04-01,2024,4,2,North America,Cybertruck,Interpolated (Month),10276.38,10275.0,1.38
+76,2024-04-01,2024,4,2,North America,Model 3,Official (Quarter),14781.76,14808.0,-26.24
+77,2024-04-01,2024,4,2,North America,Model S,Interpolated (Month),7533.01,7530.0,3.01
+78,2024-04-01,2024,4,2,North America,Model X,Interpolated (Month),13785.25,13755.0,30.25
+79,2024-04-01,2024,4,2,North America,Model Y,Interpolated (Month),3811.02,3880.0,-68.98
+80,2024-05-01,2024,5,2,Asia,Cybertruck,Estimated (Region),11301.33,11299.0,2.33
+81,2024-05-01,2024,5,2,Asia,Model 3,Interpolated (Month),10069.85,10084.0,-14.15
+82,2024-05-01,2024,5,2,Asia,Model S,Interpolated (Month),10141.04,10131.0,10.04
+83,2024-05-01,2024,5,2,Asia,Model X,Interpolated (Month),11329.44,11323.0,6.45
+84,2024-05-01,2024,5,2,Asia,Model Y,Estimated (Region),13010.18,12999.0,11.18
+85,2024-05-01,2024,5,2,Europe,Cybertruck,Interpolated (Month),8758.88,8761.0,-2.12
+86,2024-05-01,2024,5,2,Europe,Model 3,Official (Quarter),8210.14,8204.0,6.14
+87,2024-05-01,2024,5,2,Europe,Model S,Official (Quarter),9625.37,9655.0,-29.63
+88,2024-05-01,2024,5,2,Europe,Model X,Estimated (Region),8363.27,8375.0,-11.73
+89,2024-05-01,2024,5,2,Europe,Model Y,Official (Quarter),15642.58,15642.0,0.58
+90,2024-05-01,2024,5,2,Middle East,Cybertruck,Interpolated (Month),15363.32,15342.0,21.31
+91,2024-05-01,2024,5,2,Middle East,Model 3,Interpolated (Month),8405.68,8419.0,-13.32
+92,2024-05-01,2024,5,2,Middle East,Model S,Interpolated (Month),11923.67,11919.0,4.67
+93,2024-05-01,2024,5,2,Middle East,Model X,Official (Quarter),11263.75,11236.0,27.75
+94,2024-05-01,2024,5,2,Middle East,Model Y,Interpolated (Month),8681.55,8707.0,-25.45
+95,2024-05-01,2024,5,2,North America,Cybertruck,Estimated (Region),14294.59,14312.0,-17.41
+96,2024-05-01,2024,5,2,North America,Model 3,Estimated (Region),7159.31,7159.0,0.31
+97,2024-05-01,2024,5,2,North America,Model S,Estimated (Region),6993.91,6960.0,33.91
+98,2024-05-01,2024,5,2,North America,Model X,Interpolated (Month),13985.26,13980.0,5.26
+99,2024-05-01,2024,5,2,North America,Model Y,Official (Quarter),13777.26,13749.0,28.26
+100,2024-06-01,2024,6,2,Asia,Cybertruck,Interpolated (Month),13485.96,13475.0,10.96
+101,2024-06-01,2024,6,2,Asia,Model 3,Interpolated (Month),6350.82,6370.0,-19.18
+102,2024-06-01,2024,6,2,Asia,Model S,Estimated (Region),9850.56,9860.0,-9.44
+103,2024-06-01,2024,6,2,Asia,Model X,Estimated (Region),16954.05,16936.0,18.05
+104,2024-06-01,2024,6,2,Asia,Model Y,Official (Quarter),11550.19,11536.0,14.19
+105,2024-06-01,2024,6,2,Europe,Cybertruck,Interpolated (Month),9162.0,9170.0,-8.0
+106,2024-06-01,2024,6,2,Europe,Model 3,Official (Quarter),12548.99,12547.0,1.99
+107,2024-06-01,2024,6,2,Europe,Model S,Official (Quarter),9876.85,9874.0,2.85
+108,2024-06-01,2024,6,2,Europe,Model X,Estimated (Region),8100.24,8099.0,1.24
+109,2024-06-01,2024,6,2,Europe,Model Y,Official (Quarter),3649.0,3651.0,-2.0
+110,2024-06-01,2024,6,2,Middle East,Cybertruck,Estimated (Region),8961.04,8995.0,-33.96
+111,2024-06-01,2024,6,2,Middle East,Model 3,Interpolated (Month),13420.15,13451.0,-30.85
+112,2024-06-01,2024,6,2,Middle East,Model S,Official (Quarter),10090.66,10092.0,-1.34
+113,2024-06-01,2024,6,2,Middle East,Model X,Estimated (Region),6684.24,6679.0,5.24
+114,2024-06-01,2024,6,2,Middle East,Model Y,Interpolated (Month),2899.89,2967.0,-67.11
+115,2024-06-01,2024,6,2,North America,Cybertruck,Estimated (Region),9114.86,9127.0,-12.13
+116,2024-06-01,2024,6,2,North America,Model 3,Estimated (Region),5839.47,5897.0,-57.53
+117,2024-06-01,2024,6,2,North America,Model S,Interpolated (Month),6751.61,6762.0,-10.39
+118,2024-06-01,2024,6,2,North America,Model X,Interpolated (Month),7079.95,7107.0,-27.05
+119,2024-06-01,2024,6,2,North America,Model Y,Estimated (Region),11476.52,11466.0,10.52
+120,2024-07-01,2024,7,3,Asia,Cybertruck,Interpolated (Month),13882.37,13917.0,-34.63
+121,2024-07-01,2024,7,3,Asia,Model 3,Official (Quarter),5168.08,5162.0,6.08
+122,2024-07-01,2024,7,3,Asia,Model S,Estimated (Region),6271.5,6295.0,-23.5
+123,2024-07-01,2024,7,3,Asia,Model X,Interpolated (Month),17406.59,17392.0,14.59
+124,2024-07-01,2024,7,3,Asia,Model Y,Estimated (Region),13981.03,13962.0,19.03
+125,2024-07-01,2024,7,3,Europe,Cybertruck,Interpolated (Month),15244.35,15180.0,64.35
+126,2024-07-01,2024,7,3,Europe,Model 3,Interpolated (Month),1467.01,1492.0,-24.99
+127,2024-07-01,2024,7,3,Europe,Model S,Estimated (Region),2581.06,2561.0,20.06
+128,2024-07-01,2024,7,3,Europe,Model X,Official (Quarter),10092.31,10126.0,-33.69
+129,2024-07-01,2024,7,3,Europe,Model Y,Interpolated (Month),4040.26,4031.0,9.26
+130,2024-07-01,2024,7,3,Middle East,Cybertruck,Estimated (Region),11778.34,11767.0,11.34
+131,2024-07-01,2024,7,3,Middle East,Model 3,Interpolated (Month),9217.21,9197.0,20.21
+132,2024-07-01,2024,7,3,Middle East,Model S,Estimated (Region),8970.91,9001.0,-30.09
+133,2024-07-01,2024,7,3,Middle East,Model X,Official (Quarter),8374.34,8381.0,-6.66
+134,2024-07-01,2024,7,3,Middle East,Model Y,Official (Quarter),5236.01,5244.0,-7.99
+135,2024-07-01,2024,7,3,North America,Cybertruck,Interpolated (Month),15734.28,15734.0,0.28
+136,2024-07-01,2024,7,3,North America,Model 3,Estimated (Region),12956.97,12960.0,-3.03
+137,2024-07-01,2024,7,3,North America,Model S,Estimated (Region),8484.58,8473.0,11.58
+138,2024-07-01,2024,7,3,North America,Model X,Estimated (Region),14160.65,14181.0,-20.35
+139,2024-07-01,2024,7,3,North America,Model Y,Official (Quarter),9204.33,9194.0,10.33
+140,2024-08-01,2024,8,3,Asia,Cybertruck,Interpolated (Month),12290.21,12279.0,11.21
+141,2024-08-01,2024,8,3,Asia,Model 3,Interpolated (Month),4361.11,4363.0,-1.89
+142,2024-08-01,2024,8,3,Asia,Model S,Estimated (Region),15880.25,15865.0,15.25
+143,2024-08-01,2024,8,3,Asia,Model X,Estimated (Region),13520.09,13506.0,14.09
+144,2024-08-01,2024,8,3,Asia,Model Y,Interpolated (Month),8752.89,8752.0,0.89
+145,2024-08-01,2024,8,3,Europe,Cybertruck,Estimated (Region),1071.97,981.0,90.97
+146,2024-08-01,2024,8,3,Europe,Model 3,Estimated (Region),11873.19,11880.0,-6.81
+147,2024-08-01,2024,8,3,Europe,Model S,Official (Quarter),18106.33,18033.0,73.33
+148,2024-08-01,2024,8,3,Europe,Model X,Official (Quarter),10408.96,10413.0,-4.04
+149,2024-08-01,2024,8,3,Europe,Model Y,Official (Quarter),8049.68,8042.0,7.68
+150,2024-08-01,2024,8,3,Middle East,Cybertruck,Estimated (Region),7429.99,7408.0,21.99
+151,2024-08-01,2024,8,3,Middle East,Model 3,Official (Quarter),4334.06,4293.0,41.06
+152,2024-08-01,2024,8,3,Middle East,Model S,Interpolated (Month),8708.52,8703.0,5.52
+153,2024-08-01,2024,8,3,Middle East,Model X,Interpolated (Month),12007.95,11996.0,11.95
+154,2024-08-01,2024,8,3,Middle East,Model Y,Interpolated (Month),14074.54,14108.0,-33.46
+155,2024-08-01,2024,8,3,North America,Cybertruck,Estimated (Region),8278.33,8278.0,0.33
+156,2024-08-01,2024,8,3,North America,Model 3,Estimated (Region),8133.41,8129.0,4.41
+157,2024-08-01,2024,8,3,North America,Model S,Interpolated (Month),13283.03,13280.0,3.03
+158,2024-08-01,2024,8,3,North America,Model X,Interpolated (Month),15652.02,15634.0,18.03
+159,2024-08-01,2024,8,3,North America,Model Y,Estimated (Region),9522.66,9497.0,25.67
+160,2024-09-01,2024,9,3,Asia,Cybertruck,Interpolated (Month),9925.32,9927.0,-1.67
+161,2024-09-01,2024,9,3,Asia,Model 3,Official (Quarter),11584.94,11553.0,31.95
+162,2024-09-01,2024,9,3,Asia,Model S,Official (Quarter),10737.17,10748.0,-10.83
+163,2024-09-01,2024,9,3,Asia,Model X,Official (Quarter),8405.98,8409.0,-3.02
+164,2024-09-01,2024,9,3,Asia,Model Y,Interpolated (Month),4435.59,4461.0,-25.41
+165,2024-09-01,2024,9,3,Europe,Cybertruck,Interpolated (Month),11105.24,11125.0,-19.76
+166,2024-09-01,2024,9,3,Europe,Model 3,Official (Quarter),14460.7,14493.0,-32.3
+167,2024-09-01,2024,9,3,Europe,Model S,Interpolated (Month),8828.48,8828.0,0.48
+168,2024-09-01,2024,9,3,Europe,Model X,Estimated (Region),12761.83,12707.0,54.83
+169,2024-09-01,2024,9,3,Europe,Model Y,Interpolated (Month),9814.49,9792.0,22.49
+170,2024-09-01,2024,9,3,Middle East,Cybertruck,Official (Quarter),5671.89,5699.0,-27.11
+171,2024-09-01,2024,9,3,Middle East,Model 3,Official (Quarter),14862.01,14814.0,48.01
+172,2024-09-01,2024,9,3,Middle East,Model S,Interpolated (Month),11155.69,11173.0,-17.31
+173,2024-09-01,2024,9,3,Middle East,Model X,Estimated (Region),4022.7,4042.0,-19.3
+174,2024-09-01,2024,9,3,Middle East,Model Y,Official (Quarter),4632.78,4620.0,12.78
+175,2024-09-01,2024,9,3,North America,Cybertruck,Estimated (Region),9118.7,9132.0,-13.3
+176,2024-09-01,2024,9,3,North America,Model 3,Interpolated (Month),19513.25,19606.0,-92.75
+177,2024-09-01,2024,9,3,North America,Model S,Estimated (Region),10741.96,10739.0,2.96
+178,2024-09-01,2024,9,3,North America,Model X,Interpolated (Month),9727.43,9727.0,0.43
+179,2024-09-01,2024,9,3,North America,Model Y,Interpolated (Month),4441.33,4373.0,68.33
+180,2024-10-01,2024,10,4,Asia,Cybertruck,Interpolated (Month),8162.16,8169.0,-6.84
+181,2024-10-01,2024,10,4,Asia,Model 3,Official (Quarter),11284.2,11301.0,-16.79
+182,2024-10-01,2024,10,4,Asia,Model S,Interpolated (Month),10782.94,10792.0,-9.06
+183,2024-10-01,2024,10,4,Asia,Model X,Estimated (Region),4346.12,4300.0,46.12
+184,2024-10-01,2024,10,4,Asia,Model Y,Official (Quarter),9175.1,9150.0,25.1
+185,2024-10-01,2024,10,4,Europe,Cybertruck,Official (Quarter),11337.88,11346.0,-8.12
+186,2024-10-01,2024,10,4,Europe,Model 3,Official (Quarter),4143.27,4158.0,-14.73
+187,2024-10-01,2024,10,4,Europe,Model S,Interpolated (Month),9432.06,9425.0,7.06
+188,2024-10-01,2024,10,4,Europe,Model X,Estimated (Region),10771.65,10751.0,20.65
+189,2024-10-01,2024,10,4,Europe,Model Y,Official (Quarter),5692.67,5697.0,-4.33
+190,2024-10-01,2024,10,4,Middle East,Cybertruck,Estimated (Region),11492.32,11501.0,-8.68
+191,2024-10-01,2024,10,4,Middle East,Model 3,Official (Quarter),13289.54,13290.0,-0.46
+192,2024-10-01,2024,10,4,Middle East,Model S,Official (Quarter),14286.6,14285.0,1.6
+193,2024-10-01,2024,10,4,Middle East,Model X,Official (Quarter),11339.82,11341.0,-1.18
+194,2024-10-01,2024,10,4,Middle East,Model Y,Interpolated (Month),9790.82,9793.0,-2.18
+195,2024-10-01,2024,10,4,North America,Cybertruck,Estimated (Region),15355.84,15430.0,-74.16
+196,2024-10-01,2024,10,4,North America,Model 3,Interpolated (Month),5700.69,5736.0,-35.31
+197,2024-10-01,2024,10,4,North America,Model S,Interpolated (Month),11026.66,11035.0,-8.34
+198,2024-10-01,2024,10,4,North America,Model X,Interpolated (Month),6981.32,6997.0,-15.68
+199,2024-10-01,2024,10,4,North America,Model Y,Official (Quarter),8805.84,8801.0,4.84
+200,2024-11-01,2024,11,4,Asia,Cybertruck,Estimated (Region),11259.75,11286.0,-26.25
+201,2024-11-01,2024,11,4,Asia,Model 3,Estimated (Region),12739.92,12742.0,-2.08
+202,2024-11-01,2024,11,4,Asia,Model S,Estimated (Region),6694.62,6687.0,7.62
+203,2024-11-01,2024,11,4,Asia,Model X,Estimated (Region),12243.81,12222.0,21.81
+204,2024-11-01,2024,11,4,Asia,Model Y,Estimated (Region),18128.06,18216.0,-87.94
+205,2024-11-01,2024,11,4,Europe,Cybertruck,Interpolated (Month),15299.47,15338.0,-38.53
+206,2024-11-01,2024,11,4,Europe,Model 3,Estimated (Region),5930.58,5924.0,6.58
+207,2024-11-01,2024,11,4,Europe,Model S,Interpolated (Month),8164.08,8163.0,1.08
+208,2024-11-01,2024,11,4,Europe,Model X,Interpolated (Month),6753.96,6741.0,12.96
+209,2024-11-01,2024,11,4,Europe,Model Y,Official (Quarter),5556.71,5572.0,-15.29
+210,2024-11-01,2024,11,4,Middle East,Cybertruck,Interpolated (Month),11774.13,11790.0,-15.87
+211,2024-11-01,2024,11,4,Middle East,Model 3,Official (Quarter),11249.66,11275.0,-25.34
+212,2024-11-01,2024,11,4,Middle East,Model S,Estimated (Region),10452.31,10466.0,-13.69
+213,2024-11-01,2024,11,4,Middle East,Model X,Interpolated (Month),9935.87,9916.0,19.87
+214,2024-11-01,2024,11,4,Middle East,Model Y,Official (Quarter),5242.87,5203.0,39.87
+215,2024-11-01,2024,11,4,North America,Cybertruck,Interpolated (Month),6764.05,6773.0,-8.95
+216,2024-11-01,2024,11,4,North America,Model 3,Official (Quarter),13898.68,13906.0,-7.32
+217,2024-11-01,2024,11,4,North America,Model S,Estimated (Region),10619.67,10629.0,-9.33
+218,2024-11-01,2024,11,4,North America,Model X,Estimated (Region),9480.54,9466.0,14.54
+219,2024-11-01,2024,11,4,North America,Model Y,Interpolated (Month),10836.37,10821.0,15.37
+220,2024-12-01,2024,12,4,Asia,Cybertruck,Official (Quarter),6397.02,6440.0,-42.98
+221,2024-12-01,2024,12,4,Asia,Model 3,Official (Quarter),10462.26,10495.0,-32.74
+222,2024-12-01,2024,12,4,Asia,Model S,Estimated (Region),10260.51,10239.0,21.51
+223,2024-12-01,2024,12,4,Asia,Model X,Estimated (Region),18112.9,18088.0,24.9
+224,2024-12-01,2024,12,4,Asia,Model Y,Interpolated (Month),17264.15,17324.0,-59.85
+225,2024-12-01,2024,12,4,Europe,Cybertruck,Interpolated (Month),9045.23,9061.0,-15.77
+226,2024-12-01,2024,12,4,Europe,Model 3,Estimated (Region),5843.18,5881.0,-37.82
+227,2024-12-01,2024,12,4,Europe,Model S,Interpolated (Month),13859.71,13871.0,-11.29
+228,2024-12-01,2024,12,4,Europe,Model X,Interpolated (Month),10872.65,10907.0,-34.35
+229,2024-12-01,2024,12,4,Europe,Model Y,Official (Quarter),6656.47,6662.0,-5.53
+230,2024-12-01,2024,12,4,Middle East,Cybertruck,Official (Quarter),12816.36,12805.0,11.37
+231,2024-12-01,2024,12,4,Middle East,Model 3,Official (Quarter),5678.05,5717.0,-38.95
+232,2024-12-01,2024,12,4,Middle East,Model S,Interpolated (Month),6140.37,6156.0,-15.63
+233,2024-12-01,2024,12,4,Middle East,Model X,Official (Quarter),6832.37,6862.0,-29.63
+234,2024-12-01,2024,12,4,Middle East,Model Y,Interpolated (Month),6342.17,6349.0,-6.83
+235,2024-12-01,2024,12,4,North America,Cybertruck,Estimated (Region),10880.52,10873.0,7.52
+236,2024-12-01,2024,12,4,North America,Model 3,Estimated (Region),9093.24,9134.0,-40.76
+237,2024-12-01,2024,12,4,North America,Model S,Interpolated (Month),8552.23,8547.0,5.23
+238,2024-12-01,2024,12,4,North America,Model X,Interpolated (Month),13781.39,13738.0,43.39
+239,2024-12-01,2024,12,4,North America,Model Y,Interpolated (Month),11495.67,11479.0,16.67
+240,2025-01-01,2025,1,1,Asia,Cybertruck,Official (Quarter),10470.62,10494.0,-23.38
+241,2025-01-01,2025,1,1,Asia,Model 3,Official (Quarter),15967.84,15910.0,57.84
+242,2025-01-01,2025,1,1,Asia,Model S,Interpolated (Month),13036.5,13061.0,-24.5
+243,2025-01-01,2025,1,1,Asia,Model X,Official (Quarter),12012.94,12017.0,-4.06
+244,2025-01-01,2025,1,1,Asia,Model Y,Interpolated (Month),7815.62,7834.0,-18.38
+245,2025-01-01,2025,1,1,Europe,Cybertruck,Interpolated (Month),10175.8,10166.0,9.8
+246,2025-01-01,2025,1,1,Europe,Model 3,Official (Quarter),14763.44,14788.0,-24.56
+247,2025-01-01,2025,1,1,Europe,Model S,Official (Quarter),7134.45,7178.0,-43.55
+248,2025-01-01,2025,1,1,Europe,Model X,Estimated (Region),6923.04,6915.0,8.04
+249,2025-01-01,2025,1,1,Europe,Model Y,Official (Quarter),13266.28,13291.0,-24.72
+250,2025-01-01,2025,1,1,Middle East,Cybertruck,Official (Quarter),4171.55,4241.0,-69.45
+251,2025-01-01,2025,1,1,Middle East,Model 3,Official (Quarter),11800.47,11830.0,-29.53
+252,2025-01-01,2025,1,1,Middle East,Model S,Official (Quarter),9103.02,9133.0,-29.98
+253,2025-01-01,2025,1,1,Middle East,Model X,Interpolated (Month),11723.04,11734.0,-10.96
+254,2025-01-01,2025,1,1,Middle East,Model Y,Estimated (Region),11921.32,11912.0,9.32
+255,2025-01-01,2025,1,1,North America,Cybertruck,Official (Quarter),1961.18,2006.0,-44.82
+256,2025-01-01,2025,1,1,North America,Model 3,Interpolated (Month),2907.21,2960.0,-52.79
+257,2025-01-01,2025,1,1,North America,Model S,Estimated (Region),5942.6,5949.0,-6.4
+258,2025-01-01,2025,1,1,North America,Model X,Official (Quarter),6056.68,6076.0,-19.32
+259,2025-01-01,2025,1,1,North America,Model Y,Official (Quarter),6890.49,6916.0,-25.51
+260,2025-02-01,2025,2,1,Asia,Cybertruck,Official (Quarter),11885.44,11891.0,-5.56
+261,2025-02-01,2025,2,1,Asia,Model 3,Interpolated (Month),17454.56,17456.0,-1.44
+262,2025-02-01,2025,2,1,Asia,Model S,Estimated (Region),7205.41,7214.0,-8.59
+263,2025-02-01,2025,2,1,Asia,Model X,Estimated (Region),19849.2,20012.0,-162.79
+264,2025-02-01,2025,2,1,Asia,Model Y,Estimated (Region),8034.74,8064.0,-29.26
+265,2025-02-01,2025,2,1,Europe,Cybertruck,Official (Quarter),7354.48,7305.0,49.48
+266,2025-02-01,2025,2,1,Europe,Model 3,Interpolated (Month),9531.98,9545.0,-13.02
+267,2025-02-01,2025,2,1,Europe,Model S,Interpolated (Month),10681.02,10702.0,-20.98
+268,2025-02-01,2025,2,1,Europe,Model X,Official (Quarter),16401.47,16396.0,5.47
+269,2025-02-01,2025,2,1,Europe,Model Y,Official (Quarter),1487.88,1589.0,-101.12
+270,2025-02-01,2025,2,1,Middle East,Cybertruck,Official (Quarter),6709.18,6699.0,10.19
+271,2025-02-01,2025,2,1,Middle East,Model 3,Official (Quarter),6577.31,6578.0,-0.69
+272,2025-02-01,2025,2,1,Middle East,Model S,Estimated (Region),1002.95,889.0,113.95
+273,2025-02-01,2025,2,1,Middle East,Model X,Official (Quarter),8940.24,8905.0,35.25
+274,2025-02-01,2025,2,1,Middle East,Model Y,Estimated (Region),7556.94,7540.0,16.94
+275,2025-02-01,2025,2,1,North America,Cybertruck,Official (Quarter),12402.39,12396.0,6.39
+276,2025-02-01,2025,2,1,North America,Model 3,Interpolated (Month),8588.6,8589.0,-0.4
+277,2025-02-01,2025,2,1,North America,Model S,Official (Quarter),10837.99,10862.0,-24.01
+278,2025-02-01,2025,2,1,North America,Model X,Official (Quarter),13669.11,13671.0,-1.89
+279,2025-02-01,2025,2,1,North America,Model Y,Estimated (Region),8772.31,8758.0,14.31
+280,2025-03-01,2025,3,1,Asia,Cybertruck,Estimated (Region),8760.44,8756.0,4.44
+281,2025-03-01,2025,3,1,Asia,Model 3,Official (Quarter),12244.29,12262.0,-17.71
+282,2025-03-01,2025,3,1,Asia,Model S,Interpolated (Month),8686.08,8661.0,25.08
+283,2025-03-01,2025,3,1,Asia,Model X,Estimated (Region),11976.41,11956.0,20.41
+284,2025-03-01,2025,3,1,Asia,Model Y,Official (Quarter),10232.11,10220.0,12.11
+285,2025-03-01,2025,3,1,Europe,Cybertruck,Estimated (Region),18352.26,18467.0,-114.74
+286,2025-03-01,2025,3,1,Europe,Model 3,Estimated (Region),4340.12,4322.0,18.12
+287,2025-03-01,2025,3,1,Europe,Model S,Official (Quarter),13691.54,13639.0,52.54
+288,2025-03-01,2025,3,1,Europe,Model X,Official (Quarter),10879.86,10895.0,-15.15
+289,2025-03-01,2025,3,1,Europe,Model Y,Interpolated (Month),10947.92,10934.0,13.92
+290,2025-03-01,2025,3,1,Middle East,Cybertruck,Estimated (Region),5246.5,5209.0,37.5
+291,2025-03-01,2025,3,1,Middle East,Model 3,Interpolated (Month),15281.47,15264.0,17.47
+292,2025-03-01,2025,3,1,Middle East,Model S,Official (Quarter),11627.12,11610.0,17.12
+293,2025-03-01,2025,3,1,Middle East,Model X,Estimated (Region),9215.31,9205.0,10.31
+294,2025-03-01,2025,3,1,Middle East,Model Y,Official (Quarter),13771.38,13821.0,-49.62
+295,2025-03-01,2025,3,1,North America,Cybertruck,Official (Quarter),17158.2,17079.0,79.2
+296,2025-03-01,2025,3,1,North America,Model 3,Interpolated (Month),6580.93,6581.0,-0.07
+297,2025-03-01,2025,3,1,North America,Model S,Official (Quarter),10091.75,10136.0,-44.25
+298,2025-03-01,2025,3,1,North America,Model X,Official (Quarter),4014.71,4027.0,-12.29
+299,2025-03-01,2025,3,1,North America,Model Y,Estimated (Region),9322.07,9324.0,-1.93
+300,2025-04-01,2025,4,2,Asia,Cybertruck,Official (Quarter),7646.47,7653.0,-6.53
+301,2025-04-01,2025,4,2,Asia,Model 3,Interpolated (Month),8407.1,8438.0,-30.9
+302,2025-04-01,2025,4,2,Asia,Model S,Interpolated (Month),8529.86,8531.0,-1.13
+303,2025-04-01,2025,4,2,Asia,Model X,Official (Quarter),11371.45,11382.0,-10.55
+304,2025-04-01,2025,4,2,Asia,Model Y,Interpolated (Month),9755.07,9751.0,4.07
+305,2025-04-01,2025,4,2,Europe,Cybertruck,Official (Quarter),9388.8,9374.0,14.8
+306,2025-04-01,2025,4,2,Europe,Model 3,Interpolated (Month),12771.5,12743.0,28.5
+307,2025-04-01,2025,4,2,Europe,Model S,Estimated (Region),13952.49,13977.0,-24.51
+308,2025-04-01,2025,4,2,Europe,Model X,Estimated (Region),8926.6,8951.0,-24.4
+309,2025-04-01,2025,4,2,Europe,Model Y,Official (Quarter),12367.21,12364.0,3.21
+310,2025-04-01,2025,4,2,Middle East,Cybertruck,Official (Quarter),11521.51,11544.0,-22.49
+311,2025-04-01,2025,4,2,Middle East,Model 3,Interpolated (Month),14342.59,14345.0,-2.41
+312,2025-04-01,2025,4,2,Middle East,Model S,Interpolated (Month),6988.7,6995.0,-6.3
+313,2025-04-01,2025,4,2,Middle East,Model X,Official (Quarter),11764.74,11783.0,-18.26
+314,2025-04-01,2025,4,2,Middle East,Model Y,Estimated (Region),10051.13,10058.0,-6.87
+315,2025-04-01,2025,4,2,North America,Cybertruck,Official (Quarter),7767.67,7767.0,0.67
+316,2025-04-01,2025,4,2,North America,Model 3,Estimated (Region),9274.24,9260.0,14.24
+317,2025-04-01,2025,4,2,North America,Model S,Interpolated (Month),14635.41,14646.0,-10.59
+318,2025-04-01,2025,4,2,North America,Model X,Official (Quarter),8107.25,8085.0,22.25
+319,2025-04-01,2025,4,2,North America,Model Y,Official (Quarter),12077.95,12062.0,15.95
+320,2025-05-01,2025,5,2,Asia,Cybertruck,Interpolated (Month),5955.32,5937.0,18.33
+321,2025-05-01,2025,5,2,Asia,Model 3,Official (Quarter),3921.25,3900.0,21.25
+322,2025-05-01,2025,5,2,Asia,Model S,Official (Quarter),10537.23,10564.0,-26.77
+323,2025-05-01,2025,5,2,Asia,Model X,Estimated (Region),8532.58,8555.0,-22.42
+324,2025-05-01,2025,5,2,Asia,Model Y,Official (Quarter),10463.59,10489.0,-25.41
+325,2025-05-01,2025,5,2,Europe,Cybertruck,Estimated (Region),6105.19,6127.0,-21.81
+326,2025-05-01,2025,5,2,Europe,Model 3,Interpolated (Month),7898.4,7889.0,9.4
+327,2025-05-01,2025,5,2,Europe,Model S,Interpolated (Month),7869.13,7869.0,0.13
+328,2025-05-01,2025,5,2,Europe,Model X,Estimated (Region),5486.53,5490.0,-3.47
+329,2025-05-01,2025,5,2,Europe,Model Y,Interpolated (Month),7360.28,7394.0,-33.72
+330,2025-05-01,2025,5,2,Middle East,Cybertruck,Official (Quarter),9448.69,9413.0,35.69
+331,2025-05-01,2025,5,2,Middle East,Model 3,Official (Quarter),6878.15,6902.0,-23.85
+332,2025-05-01,2025,5,2,Middle East,Model S,Official (Quarter),12126.96,12152.0,-25.04
+333,2025-05-01,2025,5,2,Middle East,Model X,Interpolated (Month),9106.84,9105.0,1.84
+334,2025-05-01,2025,5,2,Middle East,Model Y,Interpolated (Month),9318.61,9312.0,6.61
+335,2025-05-01,2025,5,2,North America,Cybertruck,Estimated (Region),6890.75,6900.0,-9.25
+336,2025-05-01,2025,5,2,North America,Model 3,Official (Quarter),13267.41,13243.0,24.41
+337,2025-05-01,2025,5,2,North America,Model S,Interpolated (Month),7717.08,7732.0,-14.92
+338,2025-05-01,2025,5,2,North America,Model X,Estimated (Region),11019.87,11008.0,11.87
+339,2025-05-01,2025,5,2,North America,Model Y,Interpolated (Month),12438.49,12396.0,42.49
+340,2025-06-01,2025,6,2,Asia,Cybertruck,Estimated (Region),8629.69,8638.0,-8.31
+341,2025-06-01,2025,6,2,Asia,Model 3,Estimated (Region),9813.03,9808.0,5.03
+342,2025-06-01,2025,6,2,Asia,Model S,Estimated (Region),11263.25,11262.0,1.25
+343,2025-06-01,2025,6,2,Asia,Model X,Official (Quarter),9638.47,9651.0,-12.53
+344,2025-06-01,2025,6,2,Asia,Model Y,Interpolated (Month),7671.37,7667.0,4.37
+345,2025-06-01,2025,6,2,Europe,Cybertruck,Interpolated (Month),12021.97,12027.0,-5.03
+346,2025-06-01,2025,6,2,Europe,Model 3,Estimated (Region),9985.65,10014.0,-28.35
+347,2025-06-01,2025,6,2,Europe,Model S,Interpolated (Month),14162.03,14180.0,-17.97
+348,2025-06-01,2025,6,2,Europe,Model X,Official (Quarter),9204.51,9221.0,-16.49
+349,2025-06-01,2025,6,2,Europe,Model Y,Official (Quarter),6131.87,6182.0,-50.13
+350,2025-06-01,2025,6,2,Middle East,Cybertruck,Official (Quarter),14624.94,14633.0,-8.06
+351,2025-06-01,2025,6,2,Middle East,Model 3,Interpolated (Month),8279.63,8280.0,-0.37
+352,2025-06-01,2025,6,2,Middle East,Model S,Official (Quarter),9097.07,9097.0,0.07
+353,2025-06-01,2025,6,2,Middle East,Model X,Estimated (Region),16737.4,16710.0,27.4
+354,2025-06-01,2025,6,2,Middle East,Model Y,Official (Quarter),6699.76,6722.0,-22.23
+355,2025-06-01,2025,6,2,North America,Cybertruck,Interpolated (Month),8321.68,8313.0,8.68
+356,2025-06-01,2025,6,2,North America,Model 3,Official (Quarter),8375.47,8352.0,23.47
+357,2025-06-01,2025,6,2,North America,Model S,Official (Quarter),5082.75,5082.0,0.75
+358,2025-06-01,2025,6,2,North America,Model X,Estimated (Region),8126.33,8118.0,8.33
+359,2025-06-01,2025,6,2,North America,Model Y,Estimated (Region),15978.83,15994.0,-15.17
+360,2025-07-01,2025,7,3,Asia,Cybertruck,Official (Quarter),2684.56,2723.0,-38.44
+361,2025-07-01,2025,7,3,Asia,Model 3,Official (Quarter),10592.36,10582.0,10.37
+362,2025-07-01,2025,7,3,Asia,Model S,Interpolated (Month),8367.45,8354.0,13.45
+363,2025-07-01,2025,7,3,Asia,Model X,Estimated (Region),16098.67,16163.0,-64.33
+364,2025-07-01,2025,7,3,Asia,Model Y,Interpolated (Month),7905.23,7894.0,11.23
+365,2025-07-01,2025,7,3,Europe,Cybertruck,Estimated (Region),9986.85,10000.0,-13.15
+366,2025-07-01,2025,7,3,Europe,Model 3,Interpolated (Month),16167.05,16165.0,2.05
+367,2025-07-01,2025,7,3,Europe,Model S,Official (Quarter),7273.2,7263.0,10.2
+368,2025-07-01,2025,7,3,Europe,Model X,Estimated (Region),15328.32,15335.0,-6.68
+369,2025-07-01,2025,7,3,Europe,Model Y,Interpolated (Month),6145.31,6151.0,-5.69
+370,2025-07-01,2025,7,3,Middle East,Cybertruck,Official (Quarter),15493.93,15454.0,39.93
+371,2025-07-01,2025,7,3,Middle East,Model 3,Official (Quarter),8462.82,8450.0,12.82
+372,2025-07-01,2025,7,3,Middle East,Model S,Interpolated (Month),17418.86,17474.0,-55.14
+373,2025-07-01,2025,7,3,Middle East,Model X,Official (Quarter),12800.77,12850.0,-49.23
+374,2025-07-01,2025,7,3,Middle East,Model Y,Official (Quarter),9589.77,9589.0,0.77
+375,2025-07-01,2025,7,3,North America,Cybertruck,Interpolated (Month),5647.42,5648.0,-0.58
+376,2025-07-01,2025,7,3,North America,Model 3,Official (Quarter),6157.46,6187.0,-29.54
+377,2025-07-01,2025,7,3,North America,Model S,Interpolated (Month),8005.11,8011.0,-5.89
+378,2025-07-01,2025,7,3,North America,Model X,Estimated (Region),4633.34,4649.0,-15.66
+379,2025-07-01,2025,7,3,North America,Model Y,Estimated (Region),12424.08,12448.0,-23.92
+380,2025-08-01,2025,8,3,Asia,Cybertruck,Estimated (Region),14784.52,14792.0,-7.48
+381,2025-08-01,2025,8,3,Asia,Model 3,Estimated (Region),9541.03,9563.0,-21.97
+382,2025-08-01,2025,8,3,Asia,Model S,Estimated (Region),11867.44,11848.0,19.44
+383,2025-08-01,2025,8,3,Asia,Model X,Official (Quarter),11482.83,11494.0,-11.17
+384,2025-08-01,2025,8,3,Asia,Model Y,Official (Quarter),8948.72,8949.0,-0.28
+385,2025-08-01,2025,8,3,Europe,Cybertruck,Interpolated (Month),11451.76,11435.0,16.75
+386,2025-08-01,2025,8,3,Europe,Model 3,Official (Quarter),9680.74,9675.0,5.74
+387,2025-08-01,2025,8,3,Europe,Model S,Estimated (Region),1060.57,1129.0,-68.43
+388,2025-08-01,2025,8,3,Europe,Model X,Official (Quarter),13353.32,13341.0,12.32
+389,2025-08-01,2025,8,3,Europe,Model Y,Estimated (Region),11163.87,11152.0,11.87
+390,2025-08-01,2025,8,3,Middle East,Cybertruck,Interpolated (Month),9892.2,9888.0,4.21
+391,2025-08-01,2025,8,3,Middle East,Model 3,Official (Quarter),13651.87,13723.0,-71.13
+392,2025-08-01,2025,8,3,Middle East,Model S,Interpolated (Month),8853.98,8857.0,-3.02
+393,2025-08-01,2025,8,3,Middle East,Model X,Estimated (Region),17177.9,17242.0,-64.1
+394,2025-08-01,2025,8,3,Middle East,Model Y,Official (Quarter),8131.16,8158.0,-26.84
+395,2025-08-01,2025,8,3,North America,Cybertruck,Interpolated (Month),8047.23,8051.0,-3.77
+396,2025-08-01,2025,8,3,North America,Model 3,Estimated (Region),12649.9,12625.0,24.91
+397,2025-08-01,2025,8,3,North America,Model S,Interpolated (Month),15250.95,15156.0,94.95
+398,2025-08-01,2025,8,3,North America,Model X,Estimated (Region),5557.88,5547.0,10.88
+399,2025-08-01,2025,8,3,North America,Model Y,Official (Quarter),11724.78,11732.0,-7.22
+400,2025-09-01,2025,9,3,Asia,Cybertruck,Official (Quarter),9262.08,9269.0,-6.92
+401,2025-09-01,2025,9,3,Asia,Model 3,Estimated (Region),13485.67,13486.0,-0.33
+402,2025-09-01,2025,9,3,Asia,Model S,Official (Quarter),7949.32,7957.0,-7.68
+403,2025-09-01,2025,9,3,Asia,Model X,Interpolated (Month),12069.95,12084.0,-14.05
+404,2025-09-01,2025,9,3,Asia,Model Y,Official (Quarter),1655.83,1662.0,-6.17
+405,2025-09-01,2025,9,3,Europe,Cybertruck,Estimated (Region),10364.89,10381.0,-16.11
+406,2025-09-01,2025,9,3,Europe,Model 3,Estimated (Region),6521.77,6508.0,13.77
+407,2025-09-01,2025,9,3,Europe,Model S,Interpolated (Month),3070.61,3139.0,-68.39
+408,2025-09-01,2025,9,3,Europe,Model X,Estimated (Region),6342.53,6319.0,23.53
+409,2025-09-01,2025,9,3,Europe,Model Y,Official (Quarter),6694.91,6670.0,24.91
+410,2025-09-01,2025,9,3,Middle East,Cybertruck,Official (Quarter),7145.65,7166.0,-20.35
+411,2025-09-01,2025,9,3,Middle East,Model 3,Interpolated (Month),10186.82,10184.0,2.82
+412,2025-09-01,2025,9,3,Middle East,Model S,Interpolated (Month),7762.57,7781.0,-18.43
+413,2025-09-01,2025,9,3,Middle East,Model X,Interpolated (Month),12995.31,12995.0,0.31
+414,2025-09-01,2025,9,3,Middle East,Model Y,Official (Quarter),12560.38,12555.0,5.38
+415,2025-09-01,2025,9,3,North America,Cybertruck,Estimated (Region),13792.18,13798.0,-5.83
+416,2025-09-01,2025,9,3,North America,Model 3,Estimated (Region),11324.19,11340.0,-15.81
+417,2025-09-01,2025,9,3,North America,Model S,Interpolated (Month),17669.96,17854.0,-184.04
+418,2025-09-01,2025,9,3,North America,Model X,Interpolated (Month),15744.87,15736.0,8.87
+419,2025-09-01,2025,9,3,North America,Model Y,Estimated (Region),6461.31,6453.0,8.31
+420,2025-10-01,2025,10,4,Asia,Cybertruck,Official (Quarter),3069.4,3031.0,38.4
+421,2025-10-01,2025,10,4,Asia,Model 3,Official (Quarter),15397.5,15394.0,3.5
+422,2025-10-01,2025,10,4,Asia,Model S,Estimated (Region),13492.7,13514.0,-21.3
+423,2025-10-01,2025,10,4,Asia,Model X,Official (Quarter),5000.45,5013.0,-12.55
+424,2025-10-01,2025,10,4,Asia,Model Y,Estimated (Region),3411.98,3475.0,-63.02
+425,2025-10-01,2025,10,4,Europe,Cybertruck,Estimated (Region),16430.7,16403.0,27.7
+426,2025-10-01,2025,10,4,Europe,Model 3,Official (Quarter),7655.08,7677.0,-21.92
+427,2025-10-01,2025,10,4,Europe,Model S,Official (Quarter),6263.37,6234.0,29.37
+428,2025-10-01,2025,10,4,Europe,Model X,Estimated (Region),9982.0,9986.0,-4.0
+429,2025-10-01,2025,10,4,Europe,Model Y,Official (Quarter),8749.83,8720.0,29.83
+430,2025-10-01,2025,10,4,Middle East,Cybertruck,Estimated (Region),10173.12,10175.0,-1.88
+431,2025-10-01,2025,10,4,Middle East,Model 3,Official (Quarter),13436.98,13412.0,24.98
+432,2025-10-01,2025,10,4,Middle East,Model S,Official (Quarter),8176.14,8179.0,-2.86
+433,2025-10-01,2025,10,4,Middle East,Model X,Official (Quarter),8879.93,8887.0,-7.07
+434,2025-10-01,2025,10,4,Middle East,Model Y,Estimated (Region),11165.83,11160.0,5.83
+435,2025-10-01,2025,10,4,North America,Cybertruck,Official (Quarter),9285.87,9273.0,12.87
+436,2025-10-01,2025,10,4,North America,Model 3,Estimated (Region),5547.31,5566.0,-18.69
+437,2025-10-01,2025,10,4,North America,Model S,Estimated (Region),857.43,834.0,23.43
+438,2025-10-01,2025,10,4,North America,Model X,Official (Quarter),15970.96,16033.0,-62.04
+439,2025-10-01,2025,10,4,North America,Model Y,Interpolated (Month),6003.17,5998.0,5.17
+440,2025-11-01,2025,11,4,Asia,Cybertruck,Estimated (Region),15266.98,15194.0,72.98
+441,2025-11-01,2025,11,4,Asia,Model 3,Estimated (Region),8421.34,8454.0,-32.66
+442,2025-11-01,2025,11,4,Asia,Model S,Estimated (Region),9164.48,9181.0,-16.52
+443,2025-11-01,2025,11,4,Asia,Model X,Interpolated (Month),9967.79,9950.0,17.79
+444,2025-11-01,2025,11,4,Asia,Model Y,Estimated (Region),8691.2,8686.0,5.2
+445,2025-11-01,2025,11,4,Europe,Cybertruck,Interpolated (Month),9172.85,9171.0,1.85
+446,2025-11-01,2025,11,4,Europe,Model 3,Interpolated (Month),7816.9,7803.0,13.9
+447,2025-11-01,2025,11,4,Europe,Model S,Estimated (Region),11145.0,11138.0,7.0
+448,2025-11-01,2025,11,4,Europe,Model X,Official (Quarter),7624.3,7622.0,2.3
+449,2025-11-01,2025,11,4,Europe,Model Y,Interpolated (Month),8487.85,8475.0,12.85
+450,2025-11-01,2025,11,4,Middle East,Cybertruck,Estimated (Region),12582.86,12586.0,-3.14
+451,2025-11-01,2025,11,4,Middle East,Model 3,Interpolated (Month),4637.72,4645.0,-7.28
+452,2025-11-01,2025,11,4,Middle East,Model S,Estimated (Region),11106.4,11127.0,-20.6
+453,2025-11-01,2025,11,4,Middle East,Model X,Official (Quarter),6474.81,6457.0,17.81
+454,2025-11-01,2025,11,4,Middle East,Model Y,Interpolated (Month),15312.69,15263.0,49.69
+455,2025-11-01,2025,11,4,North America,Cybertruck,Interpolated (Month),15764.4,15743.0,21.4
+456,2025-11-01,2025,11,4,North America,Model 3,Interpolated (Month),10873.32,10859.0,14.32
+457,2025-11-01,2025,11,4,North America,Model S,Official (Quarter),9590.6,9599.0,-8.4
+458,2025-11-01,2025,11,4,North America,Model X,Interpolated (Month),3718.35,3705.0,13.35
+459,2025-11-01,2025,11,4,North America,Model Y,Estimated (Region),11493.88,11488.0,5.88
+460,2025-12-01,2025,12,4,Asia,Cybertruck,Interpolated (Month),7353.84,7317.0,36.84
+461,2025-12-01,2025,12,4,Asia,Model 3,Official (Quarter),8410.75,8406.0,4.75
+462,2025-12-01,2025,12,4,Asia,Model S,Official (Quarter),12768.58,12747.0,21.58
+463,2025-12-01,2025,12,4,Asia,Model X,Estimated (Region),13704.42,13671.0,33.42
+464,2025-12-01,2025,12,4,Asia,Model Y,Official (Quarter),14862.82,14840.0,22.82
+465,2025-12-01,2025,12,4,Europe,Cybertruck,Official (Quarter),9153.65,9164.0,-10.35
+466,2025-12-01,2025,12,4,Europe,Model 3,Interpolated (Month),16551.91,16501.0,50.91
+467,2025-12-01,2025,12,4,Europe,Model S,Official (Quarter),11361.85,11374.0,-12.15
+468,2025-12-01,2025,12,4,Europe,Model X,Interpolated (Month),4558.27,4553.0,5.27
+469,2025-12-01,2025,12,4,Europe,Model Y,Estimated (Region),5838.53,5817.0,21.53
+470,2025-12-01,2025,12,4,Middle East,Cybertruck,Interpolated (Month),11983.41,11972.0,11.41
+471,2025-12-01,2025,12,4,Middle East,Model 3,Interpolated (Month),11167.02,11157.0,10.02
+472,2025-12-01,2025,12,4,Middle East,Model S,Interpolated (Month),9369.73,9394.0,-24.27
+473,2025-12-01,2025,12,4,Middle East,Model X,Interpolated (Month),9322.78,9319.0,3.78
+474,2025-12-01,2025,12,4,Middle East,Model Y,Estimated (Region),17247.62,17322.0,-74.38
+475,2025-12-01,2025,12,4,North America,Cybertruck,Official (Quarter),9669.88,9701.0,-31.12
+476,2025-12-01,2025,12,4,North America,Model 3,Official (Quarter),12070.36,12098.0,-27.64
+477,2025-12-01,2025,12,4,North America,Model S,Interpolated (Month),9895.57,9880.0,15.57
+478,2025-12-01,2025,12,4,North America,Model X,Estimated (Region),6272.34,6293.0,-20.66
+479,2025-12-01,2025,12,4,North America,Model Y,Interpolated (Month),7859.81,7865.0,-5.19
